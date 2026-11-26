@@ -43,6 +43,44 @@
       ],
       "added": "2026-11-26T21:12:00.194Z",
       "updated": "2026-11-26T21:12:00.194Z"
+    },
+    {
+      "id": "r-20261126-5cj6wc",
+      "name": "Cranberry nut bread",
+      "categories": [
+        "Bread"
+      ],
+      "types": [
+        "Quick bread"
+      ],
+      "sources": [],
+      "occasions": [],
+      "handedDownBy": "",
+      "text": "",
+      "notes": "",
+      "favorite": false,
+      "images": [
+        {
+          "full": "images/cranberry-nut-bread-20261126-5hp5cf.jpg",
+          "thumb": "images/thumbs/cranberry-nut-bread-20261126-5hp5cf.jpg",
+          "w": 1109,
+          "h": 1025,
+          "originalName": "26277.jpg",
+          "original": "images/originals/cranberry-nut-bread-20261126-5hp5cf.jpg",
+          "edits": {
+            "rotate": 0,
+            "boxes": [],
+            "crop": {
+              "x": 0,
+              "y": 0.08611184397051411,
+              "w": 1,
+              "h": 0.42721777475008405
+            }
+          }
+        }
+      ],
+      "added": "2026-11-26T21:19:58.757Z",
+      "updated": "2026-11-26T21:19:58.757Z"
     }
   ],
   "settings": {
