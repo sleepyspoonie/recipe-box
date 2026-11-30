@@ -81,6 +81,65 @@
       ],
       "added": "2026-11-26T21:19:58.757Z",
       "updated": "2026-11-26T21:19:58.757Z"
+    },
+    {
+      "id": "r-20261129-vu969a",
+      "name": "Flourless chocolate cake",
+      "categories": [
+        "Dessert"
+      ],
+      "types": [
+        "Cake"
+      ],
+      "sources": [],
+      "occasions": [],
+      "handedDownBy": "",
+      "text": "",
+      "notes": "",
+      "favorite": false,
+      "images": [
+        {
+          "full": "images/flourless-chocolate-cake-20261129-djfvc8.jpg",
+          "thumb": "images/thumbs/flourless-chocolate-cake-20261129-djfvc8.jpg",
+          "w": 1109,
+          "h": 2400,
+          "originalName": "27161.jpg",
+          "original": "images/originals/flourless-chocolate-cake-20261129-djfvc8.jpg",
+          "edits": {
+            "rotate": 0,
+            "boxes": [
+              {
+                "type": "keep",
+                "x": 0.01679322429906542,
+                "y": 0.21226183163222445,
+                "w": 0.9813084112149533,
+                "h": 0.5958333333333333
+              }
+            ],
+            "crop": null
+          }
+        },
+        {
+          "full": "images/flourless-chocolate-cake-20261129-qzdpi8.jpg",
+          "thumb": "images/thumbs/flourless-chocolate-cake-20261129-qzdpi8.jpg",
+          "w": 1076,
+          "h": 1076,
+          "originalName": "27162.jpg",
+          "original": "images/originals/flourless-chocolate-cake-20261129-qzdpi8.jpg",
+          "edits": {
+            "rotate": 0,
+            "boxes": [],
+            "crop": {
+              "x": 0.017669392523364486,
+              "y": 0.21978123162382393,
+              "w": 0.9707943925233644,
+              "h": 0.4481854838709678
+            }
+          }
+        }
+      ],
+      "added": "2026-11-30T04:49:03.512Z",
+      "updated": "2026-11-30T04:49:03.512Z"
     }
   ],
   "settings": {
