@@ -1,0 +1,559 @@
+{
+  "version": 1,
+  "recipes": [
+    {
+      "id": "r-20261126-cdemhm",
+      "name": "Butterscotch Brownies",
+      "categories": [
+        "Dessert"
+      ],
+      "types": [
+        "Brownies"
+      ],
+      "sources": [
+        "Old Faithful"
+      ],
+      "occasions": [],
+      "handedDownBy": "",
+      "text": "",
+      "notes": "",
+      "favorite": false,
+      "images": [
+        {
+          "full": "images/butterscotch-brownies-20261126-a4jw6i.webp",
+          "thumb": "images/thumbs/butterscotch-brownies-20261126-a4jw6i.webp",
+          "w": 1807,
+          "h": 2400,
+          "originalName": "3211.jpg",
+          "original": "images/originals/butterscotch-brownies-20261126-a4jw6i.webp",
+          "edits": {
+            "rotate": 0,
+            "boxes": [
+              {
+                "type": "keep",
+                "x": 0.07873735501784687,
+                "y": 0.04515194660506518,
+                "w": 0.8472597481976492,
+                "h": 0.83912185758178
+              }
+            ],
+            "crop": null
+          }
+        }
+      ],
+      "added": "2026-11-26T21:12:00.194Z",
+      "updated": "2026-11-26T21:12:00.194Z"
+    },
+    {
+      "id": "r-20261126-5cj6wc",
+      "name": "Cranberry nut bread",
+      "categories": [
+        "Bread"
+      ],
+      "types": [
+        "Quick bread"
+      ],
+      "sources": [],
+      "occasions": [],
+      "handedDownBy": "",
+      "text": "",
+      "notes": "",
+      "favorite": false,
+      "images": [
+        {
+          "full": "images/cranberry-nut-bread-20261126-5hp5cf.webp",
+          "thumb": "images/thumbs/cranberry-nut-bread-20261126-5hp5cf.webp",
+          "w": 1109,
+          "h": 1025,
+          "originalName": "26277.jpg",
+          "original": "images/originals/cranberry-nut-bread-20261126-5hp5cf.webp",
+          "edits": {
+            "rotate": 0,
+            "boxes": [],
+            "crop": {
+              "x": 0,
+              "y": 0.08611184397051411,
+              "w": 1,
+              "h": 0.42721777475008405
+            }
+          }
+        }
+      ],
+      "added": "2026-11-26T21:19:58.757Z",
+      "updated": "2026-11-26T21:19:58.757Z"
+    },
+    {
+      "id": "r-20261129-vu969a",
+      "name": "Flourless chocolate cake",
+      "categories": [
+        "Dessert"
+      ],
+      "types": [
+        "Cake"
+      ],
+      "sources": [],
+      "occasions": [],
+      "handedDownBy": "",
+      "text": "",
+      "notes": "",
+      "favorite": false,
+      "images": [
+        {
+          "full": "images/flourless-chocolate-cake-20261129-djfvc8.webp",
+          "thumb": "images/thumbs/flourless-chocolate-cake-20261129-djfvc8.webp",
+          "w": 1109,
+          "h": 2400,
+          "originalName": "27161.jpg",
+          "original": "images/originals/flourless-chocolate-cake-20261129-djfvc8.webp",
+          "edits": {
+            "rotate": 0,
+            "boxes": [
+              {
+                "type": "keep",
+                "x": 0.01679322429906542,
+                "y": 0.21226183163222445,
+                "w": 0.9813084112149533,
+                "h": 0.5958333333333333
+              }
+            ],
+            "crop": null
+          }
+        },
+        {
+          "full": "images/flourless-chocolate-cake-20261129-qzdpi8.webp",
+          "thumb": "images/thumbs/flourless-chocolate-cake-20261129-qzdpi8.webp",
+          "w": 1076,
+          "h": 1076,
+          "originalName": "27162.jpg",
+          "original": "images/originals/flourless-chocolate-cake-20261129-qzdpi8.webp",
+          "edits": {
+            "rotate": 0,
+            "boxes": [],
+            "crop": {
+              "x": 0.017669392523364486,
+              "y": 0.21978123162382393,
+              "w": 0.9707943925233644,
+              "h": 0.4481854838709678
+            }
+          }
+        }
+      ],
+      "added": "2026-11-30T04:49:03.512Z",
+      "updated": "2026-11-30T04:49:03.512Z"
+    },
+    {
+      "id": "r-20261205-jxnwky",
+      "name": "Molasses cookies",
+      "categories": [
+        "Dessert"
+      ],
+      "types": [
+        "Cookies"
+      ],
+      "sources": [],
+      "occasions": [],
+      "handedDownBy": "",
+      "text": "",
+      "notes": "",
+      "favorite": false,
+      "images": [
+        {
+          "full": "images/molasses-cookies-20261205-gmg29s.webp",
+          "thumb": "images/thumbs/molasses-cookies-20261205-gmg29s.webp",
+          "w": 2400,
+          "h": 1016,
+          "originalName": "27352.jpg"
+        }
+      ],
+      "added": "2026-12-05T22:20:27.036Z",
+      "updated": "2026-12-05T22:20:27.036Z"
+    },
+    {
+      "id": "r-20261213-xk34qw",
+      "name": "Apple salad with maple mustard vinaigrette",
+      "categories": [
+        "Salad"
+      ],
+      "types": [
+        "Salad"
+      ],
+      "sources": [
+        "Taste of home"
+      ],
+      "occasions": [],
+      "handedDownBy": "",
+      "text": "",
+      "notes": "",
+      "favorite": false,
+      "images": [
+        {
+          "full": "images/apple-salad-with-maple-mustard-vinaigret-20261213-d5dhri.webp",
+          "thumb": "images/thumbs/apple-salad-with-maple-mustard-vinaigret-20261213-d5dhri.webp",
+          "w": 1072,
+          "h": 1969,
+          "originalName": "27574.jpg",
+          "original": "images/originals/apple-salad-with-maple-mustard-vinaigret-20261213-d5dhri.webp",
+          "edits": {
+            "rotate": 0,
+            "boxes": [],
+            "crop": {
+              "x": 0.027745327102803738,
+              "y": 0.1446468230216734,
+              "w": 0.9668516355140186,
+              "h": 0.8203629032258064
+            }
+          }
+        }
+      ],
+      "added": "2026-12-14T02:44:25.601Z",
+      "updated": "2026-12-14T02:44:25.601Z"
+    },
+    {
+      "id": "r-20261213-fstmz2",
+      "name": "Greek yogurt ranch dressing",
+      "categories": [
+        "Mason jar"
+      ],
+      "types": [
+        "Salad dressing"
+      ],
+      "sources": [
+        "Mason jar salads"
+      ],
+      "occasions": [],
+      "handedDownBy": "",
+      "text": "",
+      "notes": "",
+      "favorite": false,
+      "images": [
+        {
+          "full": "images/greek-yogurt-ranch-dressing-20261213-def9m7.webp",
+          "thumb": "images/thumbs/greek-yogurt-ranch-dressing-20261213-def9m7.webp",
+          "w": 1089,
+          "h": 1348,
+          "originalName": "27575.jpg",
+          "original": "images/originals/greek-yogurt-ranch-dressing-20261213-def9m7.webp",
+          "edits": {
+            "rotate": 0,
+            "boxes": [],
+            "crop": {
+              "x": 0.017669392523364486,
+              "y": 0.2206548875378024,
+              "w": 0.9823306074766355,
+              "h": 0.561760752688172
+            }
+          }
+        }
+      ],
+      "added": "2026-12-14T02:50:22.485Z",
+      "updated": "2026-12-14T02:50:22.485Z"
+    },
+    {
+      "id": "r-20261213-twf73i",
+      "name": "Bbq chicken ranch salad",
+      "categories": [
+        "Mason jar"
+      ],
+      "types": [
+        "Salad"
+      ],
+      "sources": [],
+      "occasions": [],
+      "handedDownBy": "",
+      "text": "",
+      "notes": "Uses ranch/bbq dressing",
+      "favorite": false,
+      "images": [
+        {
+          "full": "images/bbq-chicken-ranch-salad-20261213-aag97s.webp",
+          "thumb": "images/thumbs/bbq-chicken-ranch-salad-20261213-aag97s.webp",
+          "w": 1102,
+          "h": 1606,
+          "originalName": "27576.jpg",
+          "original": "images/originals/bbq-chicken-ranch-salad-20261213-aag97s.webp",
+          "edits": {
+            "rotate": 270,
+            "boxes": [],
+            "crop": {
+              "x": 0.006279205607476635,
+              "y": 0.2805003176453293,
+              "w": 0.9937207943925234,
+              "h": 0.6692204301075269
+            }
+          }
+        }
+      ],
+      "added": "2026-12-14T02:53:07.097Z",
+      "updated": "2026-12-14T02:53:07.097Z"
+    },
+    {
+      "id": "r-20261213-6ievxe",
+      "name": "Buffalo chicken salad",
+      "categories": [
+        "Mason jar"
+      ],
+      "types": [
+        "Salad"
+      ],
+      "sources": [
+        "Mason jar salads"
+      ],
+      "occasions": [],
+      "handedDownBy": "",
+      "text": "Uses ranch/buffalo hot sauce",
+      "notes": "",
+      "favorite": false,
+      "images": [
+        {
+          "full": "images/buffalo-chicken-salad-20261213-4y2wxt.webp",
+          "thumb": "images/thumbs/buffalo-chicken-salad-20261213-4y2wxt.webp",
+          "w": 1848,
+          "h": 2309,
+          "originalName": "27578.jpg"
+        }
+      ],
+      "added": "2026-12-14T02:58:14.366Z",
+      "updated": "2026-12-14T02:58:51.674Z"
+    },
+    {
+      "id": "r-20261213-k45rk4",
+      "name": "Turkey ranch salad",
+      "categories": [
+        "Mason jar"
+      ],
+      "types": [
+        "Salad"
+      ],
+      "sources": [
+        "Mason jar salads"
+      ],
+      "occasions": [],
+      "handedDownBy": "",
+      "text": "",
+      "notes": "",
+      "favorite": false,
+      "images": [
+        {
+          "full": "images/turkey-ranch-salad-20261213-8qdbw2.webp",
+          "thumb": "images/thumbs/turkey-ranch-salad-20261213-8qdbw2.webp",
+          "w": 1695,
+          "h": 2310,
+          "originalName": "27579.jpg"
+        }
+      ],
+      "added": "2026-12-14T02:59:52.913Z",
+      "updated": "2026-12-14T02:59:52.913Z"
+    },
+    {
+      "id": "r-20261213-wvzbbf",
+      "name": "Grape and chicken salad",
+      "categories": [
+        "Mason jar"
+      ],
+      "types": [
+        "Salad"
+      ],
+      "sources": [
+        "Mason jar salads"
+      ],
+      "occasions": [],
+      "handedDownBy": "",
+      "text": "",
+      "notes": "",
+      "favorite": false,
+      "images": [
+        {
+          "full": "images/grape-and-chicken-salad-20261213-tenz65.webp",
+          "thumb": "images/thumbs/grape-and-chicken-salad-20261213-tenz65.webp",
+          "w": 1848,
+          "h": 2310,
+          "originalName": "27580.jpg"
+        }
+      ],
+      "added": "2026-12-14T03:02:11.412Z",
+      "updated": "2026-12-14T03:02:11.412Z"
+    },
+    {
+      "id": "r-20261213-wngumf",
+      "name": "Italian herb dressing",
+      "categories": [
+        "Mason jar"
+      ],
+      "types": [
+        "Salad dressing"
+      ],
+      "sources": [
+        "Mason jar salads"
+      ],
+      "occasions": [],
+      "handedDownBy": "",
+      "text": "",
+      "notes": "",
+      "favorite": false,
+      "images": [
+        {
+          "full": "images/italian-herb-dressing-20261213-b98sg2.webp",
+          "thumb": "images/thumbs/italian-herb-dressing-20261213-b98sg2.webp",
+          "w": 1848,
+          "h": 2005,
+          "originalName": "27581.jpg"
+        }
+      ],
+      "added": "2026-12-14T03:03:03.176Z",
+      "updated": "2026-12-14T03:03:03.176Z"
+    },
+    {
+      "id": "r-20261213-ud9su5",
+      "name": "Greek Mediterranean salad",
+      "categories": [
+        "Mason jar"
+      ],
+      "types": [
+        "Salad"
+      ],
+      "sources": [
+        "Mason jar salads"
+      ],
+      "occasions": [],
+      "handedDownBy": "",
+      "text": "",
+      "notes": "",
+      "favorite": false,
+      "images": [
+        {
+          "full": "images/greek-mediterranean-salad-20261213-9u34f7.webp",
+          "thumb": "images/thumbs/greek-mediterranean-salad-20261213-9u34f7.webp",
+          "w": 1093,
+          "h": 1539,
+          "originalName": "27582.jpg",
+          "original": "images/greek-mediterranean-salad-20261213-y7fpqf.webp",
+          "edits": {
+            "rotate": 0,
+            "boxes": [],
+            "crop": {
+              "x": 0.014164719626168224,
+              "y": 0.2822476294732863,
+              "w": 0.9858352803738317,
+              "h": 0.641263440860215
+            }
+          }
+        }
+      ],
+      "added": "2026-12-14T03:04:36.221Z",
+      "updated": "2026-12-14T03:05:21.268Z"
+    },
+    {
+      "id": "r-20261213-gejaq4",
+      "name": "Mediterranean chicken salad",
+      "categories": [
+        "Mason jar"
+      ],
+      "types": [
+        "Salad"
+      ],
+      "sources": [
+        "Mason jar salads"
+      ],
+      "occasions": [],
+      "handedDownBy": "",
+      "text": "",
+      "notes": "",
+      "favorite": false,
+      "images": [
+        {
+          "full": "images/mediterranean-chicken-salad-20261213-ecdmz4.webp",
+          "thumb": "images/thumbs/mediterranean-chicken-salad-20261213-ecdmz4.webp",
+          "w": 1109,
+          "h": 2400,
+          "originalName": "27583.jpg"
+        }
+      ],
+      "added": "2026-12-14T03:06:22.890Z",
+      "updated": "2026-12-14T03:06:22.890Z"
+    },
+    {
+      "id": "r-20261213-t75gss",
+      "name": "Chipotle lime dressing",
+      "categories": [
+        "Mason jar"
+      ],
+      "types": [
+        "Salad dressing"
+      ],
+      "sources": [
+        "Mason jar salads"
+      ],
+      "occasions": [],
+      "handedDownBy": "",
+      "text": "",
+      "notes": "",
+      "favorite": false,
+      "images": [
+        {
+          "full": "images/chipotle-lime-dressing-20261213-sz5f6i.webp",
+          "thumb": "images/thumbs/chipotle-lime-dressing-20261213-sz5f6i.webp",
+          "w": 989,
+          "h": 1245,
+          "originalName": "27584.jpg",
+          "original": "images/originals/chipotle-lime-dressing-20261213-sz5f6i.webp",
+          "edits": {
+            "rotate": 0,
+            "boxes": [],
+            "crop": {
+              "x": 0.041325934579439255,
+              "y": 0.29535246818296373,
+              "w": 0.8919392523364487,
+              "h": 0.5189516129032259
+            }
+          }
+        }
+      ],
+      "added": "2026-12-14T03:08:46.077Z",
+      "updated": "2026-12-14T03:08:46.077Z"
+    },
+    {
+      "id": "r-20261213-upnsyx",
+      "name": "Black bean Southwest salad",
+      "categories": [
+        "Mason jar"
+      ],
+      "types": [
+        "Salad"
+      ],
+      "sources": [
+        "Mason jar salads"
+      ],
+      "occasions": [],
+      "handedDownBy": "",
+      "text": "",
+      "notes": "Uses chipotle lime dressing",
+      "favorite": false,
+      "images": [
+        {
+          "full": "images/black-bean-southwest-salad-20261213-kj9c97.webp",
+          "thumb": "images/thumbs/black-bean-southwest-salad-20261213-kj9c97.webp",
+          "w": 1085,
+          "h": 1542,
+          "originalName": "27585.jpg",
+          "original": "images/originals/black-bean-southwest-salad-20261213-kj9c97.webp",
+          "edits": {
+            "rotate": 0,
+            "boxes": [],
+            "crop": {
+              "x": 0.02161214953271028,
+              "y": 0.24118580151629704,
+              "w": 0.9783878504672897,
+              "h": 0.6425739247311828
+            }
+          }
+        }
+      ],
+      "added": "2026-12-14T03:10:35.861Z",
+      "updated": "2026-12-14T03:10:35.861Z"
+    }
+  ],
+  "settings": {
+    "defaultGroup": "category",
+    "title": "Recipe Box"
+  }
+}
