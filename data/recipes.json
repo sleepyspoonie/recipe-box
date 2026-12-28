@@ -619,6 +619,33 @@
       ],
       "added": "2026-12-28T21:34:20.167Z",
       "updated": "2026-12-28T21:34:20.167Z"
+    },
+    {
+      "id": "r-20261228-aiub9w",
+      "name": "Chik-fil-a style salad",
+      "categories": [
+        "Mason jar"
+      ],
+      "types": [
+        "Salad"
+      ],
+      "sources": [],
+      "occasions": [],
+      "handedDownBy": "",
+      "text": "",
+      "notes": "",
+      "favorite": false,
+      "images": [
+        {
+          "full": "images/chik-fil-a-style-salad-20261228-e6duwr.webp",
+          "thumb": "images/thumbs/chik-fil-a-style-salad-20261228-e6duwr.webp",
+          "w": 1809,
+          "h": 2400,
+          "originalName": "27592.jpg"
+        }
+      ],
+      "added": "2026-12-28T21:36:03.859Z",
+      "updated": "2026-12-28T21:36:03.859Z"
     }
   ],
   "settings": {
