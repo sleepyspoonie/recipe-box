@@ -718,6 +718,36 @@
       ],
       "added": "2026-12-28T22:48:10.791Z",
       "updated": "2026-12-28T22:48:10.791Z"
+    },
+    {
+      "id": "r-20261228-nzrgmb",
+      "name": "Avacado corn fiesta",
+      "categories": [
+        "Mason jar",
+        "Salad"
+      ],
+      "types": [
+        "Salad"
+      ],
+      "sources": [
+        "Mason jar salads"
+      ],
+      "occasions": [],
+      "handedDownBy": "",
+      "text": "",
+      "notes": "",
+      "favorite": false,
+      "images": [
+        {
+          "full": "images/avacado-corn-fiesta-20261228-p5j498.webp",
+          "thumb": "images/thumbs/avacado-corn-fiesta-20261228-p5j498.webp",
+          "w": 1847,
+          "h": 2400,
+          "originalName": "27587.jpg"
+        }
+      ],
+      "added": "2026-12-28T22:49:54.699Z",
+      "updated": "2026-12-28T22:49:54.699Z"
     }
   ],
   "settings": {
