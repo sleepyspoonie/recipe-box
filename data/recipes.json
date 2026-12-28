@@ -590,6 +590,35 @@
       ],
       "added": "2026-12-28T21:31:58.488Z",
       "updated": "2026-12-28T21:31:58.488Z"
+    },
+    {
+      "id": "r-20261228-dzdja4",
+      "name": "Caesar salad",
+      "categories": [
+        "Mason jar"
+      ],
+      "types": [
+        "Salad"
+      ],
+      "sources": [
+        "Mason jar salads"
+      ],
+      "occasions": [],
+      "handedDownBy": "",
+      "text": "",
+      "notes": "",
+      "favorite": false,
+      "images": [
+        {
+          "full": "images/caesar-salad-20261228-9aks6r.webp",
+          "thumb": "images/thumbs/caesar-salad-20261228-9aks6r.webp",
+          "w": 1778,
+          "h": 2400,
+          "originalName": "27594.jpg"
+        }
+      ],
+      "added": "2026-12-28T21:34:20.167Z",
+      "updated": "2026-12-28T21:34:20.167Z"
     }
   ],
   "settings": {
