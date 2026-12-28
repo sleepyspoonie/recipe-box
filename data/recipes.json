@@ -648,35 +648,6 @@
       "updated": "2026-12-28T21:36:03.859Z"
     },
     {
-      "id": "r-20261228-smivqk",
-      "name": "Apple walnut harvest salad",
-      "categories": [
-        "Mason jar"
-      ],
-      "types": [
-        "Salad"
-      ],
-      "sources": [
-        "Mason jar salads"
-      ],
-      "occasions": [],
-      "handedDownBy": "",
-      "text": "",
-      "notes": "",
-      "favorite": false,
-      "images": [
-        {
-          "full": "images/apple-walnut-harvest-salad-20261228-9sv525.webp",
-          "thumb": "images/thumbs/apple-walnut-harvest-salad-20261228-9sv525.webp",
-          "w": 1109,
-          "h": 2400,
-          "originalName": "27591.jpg"
-        }
-      ],
-      "added": "2026-12-28T21:38:36.619Z",
-      "updated": "2026-12-28T21:38:36.619Z"
-    },
-    {
       "id": "r-20261228-us4k9k",
       "name": "Chick-fil-A style salad",
       "categories": [
