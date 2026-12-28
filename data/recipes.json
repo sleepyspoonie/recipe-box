@@ -550,6 +550,46 @@
       ],
       "added": "2026-12-14T03:10:35.861Z",
       "updated": "2026-12-14T03:10:35.861Z"
+    },
+    {
+      "id": "r-20261228-2dqmdu",
+      "name": "Caesar dressing",
+      "categories": [
+        "Mason jar"
+      ],
+      "types": [
+        "Salad dressing"
+      ],
+      "sources": [
+        "Mason jar salads"
+      ],
+      "occasions": [],
+      "handedDownBy": "",
+      "text": "",
+      "notes": "",
+      "favorite": false,
+      "images": [
+        {
+          "full": "images/caesar-dressing-20261228-83p8xe.webp",
+          "thumb": "images/thumbs/caesar-dressing-20261228-83p8xe.webp",
+          "w": 1079,
+          "h": 1264,
+          "originalName": "27593.jpg",
+          "original": "images/originals/caesar-dressing-20261228-83p8xe.webp",
+          "edits": {
+            "rotate": 0,
+            "boxes": [],
+            "crop": {
+              "x": 0.027307242990654207,
+              "y": 0.3416562316238239,
+              "w": 0.9726927570093458,
+              "h": 0.5268145161290323
+            }
+          }
+        }
+      ],
+      "added": "2026-12-28T21:31:58.488Z",
+      "updated": "2026-12-28T21:31:58.488Z"
     }
   ],
   "settings": {
