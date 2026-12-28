@@ -689,6 +689,35 @@
       ],
       "added": "2026-12-28T22:09:26.967Z",
       "updated": "2026-12-28T22:09:26.967Z"
+    },
+    {
+      "id": "r-20261228-qa9r6v",
+      "name": "Chipotle burrito bowl",
+      "categories": [
+        "Mason jar"
+      ],
+      "types": [
+        "Salad"
+      ],
+      "sources": [
+        "Mason jar salads"
+      ],
+      "occasions": [],
+      "handedDownBy": "",
+      "text": "",
+      "notes": "",
+      "favorite": false,
+      "images": [
+        {
+          "full": "images/chipotle-burrito-bowl-20261228-acyy8b.webp",
+          "thumb": "images/thumbs/chipotle-burrito-bowl-20261228-acyy8b.webp",
+          "w": 1841,
+          "h": 2400,
+          "originalName": "27588.jpg"
+        }
+      ],
+      "added": "2026-12-28T22:48:10.791Z",
+      "updated": "2026-12-28T22:48:10.791Z"
     }
   ],
   "settings": {
