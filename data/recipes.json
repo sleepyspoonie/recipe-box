@@ -748,6 +748,36 @@
       ],
       "added": "2026-12-28T22:49:54.699Z",
       "updated": "2026-12-28T22:49:54.699Z"
+    },
+    {
+      "id": "r-20261228-qjuf6r",
+      "name": "Southwest chicken salad",
+      "categories": [
+        "Mason jar",
+        "Salad"
+      ],
+      "types": [
+        "Salad"
+      ],
+      "sources": [
+        "Mason jar salads"
+      ],
+      "occasions": [],
+      "handedDownBy": "",
+      "text": "",
+      "notes": "",
+      "favorite": false,
+      "images": [
+        {
+          "full": "images/southwest-chicken-salad-20261228-eqybkq.webp",
+          "thumb": "images/thumbs/southwest-chicken-salad-20261228-eqybkq.webp",
+          "w": 1776,
+          "h": 2400,
+          "originalName": "27586.jpg"
+        }
+      ],
+      "added": "2026-12-28T22:51:47.093Z",
+      "updated": "2026-12-28T22:51:47.093Z"
     }
   ],
   "settings": {
